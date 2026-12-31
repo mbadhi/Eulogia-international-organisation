@@ -18,7 +18,7 @@ header{position:relative;z-index:10;background:#08152a;border-bottom:1px solid r
 @media (prefers-reduced-motion: no-preference) {
   @keyframes eio-rise { from { opacity:.72; transform:translateY(16px); } to { opacity:1; transform:translateY(0); } }
   @keyframes eio-pan { from { background-position:48% 55%; } to { background-position:58% 55%; } }
-  .motion-in { animation:eio-rise .65s ease-out both; }
+  .motion-in { animation:eio-rise .65s ease-out; }
   .hero { animation:eio-pan 26s ease-in-out infinite alternate; }
   .card-illustration svg { transition:transform .3s ease; }
   .card:hover .card-illustration svg, .card:focus-within .card-illustration svg { transform:translateY(-5px) scale(1.03); }
